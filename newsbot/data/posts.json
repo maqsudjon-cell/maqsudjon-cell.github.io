@@ -1,5 +1,43 @@
 [
   {
+    "id": "d5ce7097fc4f",
+    "slug": "avstraliyada-talaba-vizasi-tolovi-a-1-500-ga-oshdi-d5ce70",
+    "title": "Avstraliyada talaba vizasi to'lovi A$1,500 ga oshdi",
+    "summary": "Avstraliya mamlakat ichidagi talaba vizasi to'lovini oshirdi. Endilikda to'lov A$1,500 ga ko'tarilib, jami A$4,000 ni tashkil etadi. Bu o'zgarish 28-noyabrdan kuchga kirdi.",
+    "points": [
+      "Talaba vizasi to'lovi A$1,500 ga oshdi.",
+      "Jami to'lov A$4,000 ni tashkil etadi.",
+      "O'zgarish 28-noyabrdan kuchga kirdi."
+    ],
+    "category": "fees",
+    "importance": 5,
+    "score": 34,
+    "published": "2026-11-28T10:34:46.000Z",
+    "created": "2026-11-28T19:57:49.570Z",
+    "coverage": 4,
+    "source": {
+      "name": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/world/australia-raises-onshore-student-visa-fee-by-a1500-to-a4000/tldr",
+      "title": "Australia raises onshore student visa fee by A$1,500 to A$4,000",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com/world/australia/australia-hikes-student-visa-fee-by-a1500-for-onshore-applicants-total-cost-rises-to-a4000-article-156579352"
+      },
+      {
+        "name": "Link Newspaper",
+        "url": "https://thelinkpaper.ca/australia-increases-onshore-student-visa-charge-universities-warn-of-impact/"
+      },
+      {
+        "name": "Nacionale",
+        "url": "https://www.nacionale.com/en/articles/student-visa-fees-australia-1500-onshore-application-charge-28-november"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "c2ae49b9584e",
     "slug": "buyuk-britaniya-viza-va-fuqarolik-uchun-selt-testi-c2ae49",
     "title": "Buyuk Britaniya viza va fuqarolik uchun SELT testi",
