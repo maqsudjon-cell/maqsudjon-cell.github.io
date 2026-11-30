@@ -1,5 +1,31 @@
 [
   {
+    "id": "904b6a9955a1",
+    "slug": "reform-uk-buyuk-britaniya-graduate-route-vizasini-bekor-qilm-904b6a",
+    "title": "Reform UK Buyuk Britaniya Graduate Route vizasini bekor qilmoqchi",
+    "summary": "Reform UK partiyasi hokimiyatga kelsa, Buyuk Britaniyada Graduate Route vizasini bekor qilishga va'da berdi. Bu taklifga ko'ra, xalqaro talabalar o'qishni tugatgandan so'ng 30 kun ichida malakali ish topishlari shart bo'ladi. Aks holda, ular mamlakatni tark etishlari kutiladi.",
+    "points": [
+      "Graduate Route vizasi bekor qilinsa, muddat 2 yildan 30 kunga qisqaradi.",
+      "Talabalar “yuqori malakali, yaxshi maoshli ish” topishlari kerak.",
+      "Hozirgi viza ish taklifisiz Buyuk Britaniyada qolishga imkon beradi.",
+      "Graduate vizasi 2027-yil yanvaridan 24 oydan 18 oyga qisqaradi."
+    ],
+    "category": "guide",
+    "importance": 5,
+    "score": 36,
+    "published": "2026-11-30T12:54:00.000Z",
+    "created": "2026-11-30T13:34:34.535Z",
+    "coverage": 1,
+    "source": {
+      "name": "The PIE News",
+      "url": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected",
+      "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d5ce7097fc4f",
     "slug": "avstraliyada-talaba-vizasi-tolovi-a-1-500-ga-oshdi-d5ce70",
     "title": "Avstraliyada talaba vizasi to'lovi A$1,500 ga oshdi",
