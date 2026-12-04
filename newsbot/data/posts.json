@@ -1,5 +1,30 @@
 [
   {
+    "id": "c09aeba24319",
+    "slug": "nlng-bakalavriat-stipendiyasi-uchun-arizalar-ochildi-c09aeb",
+    "title": "NLNG bakalavriat stipendiyasi uchun arizalar ochildi",
+    "summary": "NLNG 2026/2027 o'quv yili uchun Undergraduate Scholarship Scheme (UGSS) dasturiga arizalar qabul qilmoqda. Ushbu stipendiya birinchi kurs bakalavriat talabalariga ajratiladi. Hujjatlar 2026-yil 31-dekabrgacha qabul qilinadi.",
+    "points": [
+      "Arizalar 2026-yil 31-dekabrgacha qabul qilinadi.",
+      "Dastur 2026/2027 o'quv yili birinchi kurs talabalariga mo'ljallangan.",
+      "Stipendiya NLNG tashkiloti tomonidan taqdim etiladi."
+    ],
+    "category": "deadline",
+    "importance": 3,
+    "score": 33,
+    "published": "2026-12-04T13:52:12.000Z",
+    "created": "2026-12-04T21:11:50.625Z",
+    "coverage": 1,
+    "source": {
+      "name": "Opportunity Desk",
+      "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027",
+      "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "904b6a9955a1",
     "slug": "reform-uk-buyuk-britaniya-graduate-route-vizasini-bekor-qilm-904b6a",
     "title": "Reform UK Buyuk Britaniya Graduate Route vizasini bekor qilmoqchi",
