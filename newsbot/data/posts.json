@@ -1,5 +1,31 @@
 [
   {
+    "id": "161a9dfafd78",
+    "slug": "qashqadaryolik-10-sinf-oquvchisi-ieltsdan-8-0-ball-oldi-161a9d",
+    "title": "Qashqadaryolik 10-sinf o'quvchisi IELTS'dan 8.0 ball oldi",
+    "summary": "Qashqadaryo viloyati Muborak tumanidagi 28-maktabning 10-sinf o'quvchisi Asila Nematullayeva IELTS imtihonida 8.0 ball to'pladi. U Listening bo'yicha 8.5 ball, Reading va Writing'dan 8.0 balldan hamda Speaking'dan 7.0 ball natija ko'rsatdi.",
+    "points": [
+      "Asila Nematullayeva IELTS imtihonida 8.0 ball to'pladi.",
+      "U Listening bo'yicha 8.5 ball natija ko'rsatdi.",
+      "Reading va Writing bo'limlaridan 8.0 balldan to'pladi.",
+      "Speaking bo'limi bo'yicha ko'rsatkichi 7.0 ball bo'ldi."
+    ],
+    "category": "guide",
+    "importance": 2,
+    "score": 59,
+    "published": "2026-12-05T11:15:00.000Z",
+    "created": "2026-12-05T17:56:15.379Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/jamiyat/228978-muborakda-10-sinf-oquvchisi-ielts-imtihonidan-80-ball-oldi.html",
+      "title": "Муборакда 10-синф ўқувчиси IELTS имтиҳонидан 8.0 балл олди",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c09aeba24319",
     "slug": "nlng-bakalavriat-stipendiyasi-uchun-arizalar-ochildi-c09aeb",
     "title": "NLNG bakalavriat stipendiyasi uchun arizalar ochildi",
