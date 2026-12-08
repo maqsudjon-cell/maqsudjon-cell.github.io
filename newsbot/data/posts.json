@@ -1,5 +1,31 @@
 [
   {
+    "id": "9a734ea26470",
+    "slug": "yevropadan-parvozlar-chiptalari-narxi-oshishi-mumkin-9a734e",
+    "title": "Yevropadan parvozlar chiptalari narxi oshishi mumkin",
+    "summary": "IATA ma'lumotiga ko'ra, Yevropa komissiyasining EU ETS tizimini kengaytirish taklifi 2029-yildan aviakompaniyalarga yiliga 2,4 milliard yevro qo'shimcha xarajat olib keladi. Bu har bir yo'lovchi uchun taxminan 21 yevroga to'g'ri keladi.",
+    "points": [
+      "EU ETS tizimini kengaytirish 2029-yildan kuchga kirishi taklif etilmoqda.",
+      "Bu aviakompaniyalarga yiliga 2,4 milliard yevro qo'shimcha xarajat bo'ladi.",
+      "Bir yo'lovchi uchun qo'shimcha xarajat 21 yevroni tashkil etishi mumkin.",
+      "Qoidalar Frankfurtdan 5 ming km masofagacha bo'lgan parvozlarga tegishli."
+    ],
+    "category": "fees",
+    "importance": 2,
+    "score": 47,
+    "published": "2026-12-08T10:19:00.000Z",
+    "created": "2026-12-08T10:54:09.024Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/ru/novye-pravila-eu-ets-mogut-uvelichit-raskhody-na-aviabilety-iz-evropy",
+      "title": "Новые правила EU ETS могут увеличить расходы на авиабилеты из Европы",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "161a9dfafd78",
     "slug": "qashqadaryolik-10-sinf-oquvchisi-ieltsdan-8-0-ball-oldi-161a9d",
     "title": "Qashqadaryolik 10-sinf o'quvchisi IELTS'dan 8.0 ball oldi",
