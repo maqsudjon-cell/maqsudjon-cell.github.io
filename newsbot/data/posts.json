@@ -1,5 +1,30 @@
 [
   {
+    "id": "0050556605f0",
+    "slug": "turkiya-germaniya-talaba-vizasida-xitoydan-ozib-ketdi-005055",
+    "title": "Turkiya Germaniya talaba vizasida Xitoydan o'zib ketdi",
+    "summary": "2025-yilda Germaniyaning Turkiyadagi konsulliklari 10 369 ta talaba vizasi arizasini ko'rib chiqdi. Ushbu ko'rsatkich bo'yicha Turkiya Xitoydan o'zib ketdi. Hindiston esa 28 715 ta ariza bilan yetakchilikni saqlab qoldi.",
+    "points": [
+      "2025-yilda Turkiyada 10 369 ta ariza ko'rib chiqildi.",
+      "Xitoyda ko'rib chiqilgan arizalar soni 9 167 tani tashkil etdi.",
+      "Hindistonda 28 715 ta talaba vizasi arizasi ko'rib chiqildi."
+    ],
+    "category": "guide",
+    "importance": 3,
+    "score": 33,
+    "published": "2026-12-09T11:46:28.000Z",
+    "created": "2026-12-09T11:58:44.837Z",
+    "coverage": 1,
+    "source": {
+      "name": "The PIE News",
+      "url": "https://thepienews.com/turkiye-overtakes-china-in-german-study-visa-applications",
+      "title": "Türkiye overtakes China in German study visa applications",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9a734ea26470",
     "slug": "yevropadan-parvozlar-chiptalari-narxi-oshishi-mumkin-9a734e",
     "title": "Yevropadan parvozlar chiptalari narxi oshishi mumkin",

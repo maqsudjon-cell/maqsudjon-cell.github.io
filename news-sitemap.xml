@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flarestamina.com/news/x/turkiya-germaniya-talaba-vizasida-xitoydan-ozib-ketdi-005055/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Flarestamina</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Turkiya Germaniya talaba vizasida Xitoydan o&apos;zib ketdi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flarestamina.com/news/x/yevropadan-parvozlar-chiptalari-narxi-oshishi-mumkin-9a734e/</loc>
     <news:news>
       <news:publication>
