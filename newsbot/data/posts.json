@@ -1,5 +1,31 @@
 [
   {
+    "id": "ffc54f1a8da6",
+    "slug": "ozbekistonda-haydovchilik-imtihonlari-narxi-oshishi-rad-etil-ffc54f",
+    "title": "O'zbekistonda haydovchilik imtihonlari narxi oshishi rad etildi",
+    "summary": "O'zbekiston Oliy Majlisi Senati haydovchilik guvohnomasini olish uchun imtihonlar narxi oshishi haqidagi xabarlarni rad etdi. Yuqori palata imtihon to'lovlarini oshirish masalasi ko'rib chiqilmaganini bildirdi. Xususiy imtihon markazlari uchun yagona tarif qonunchilikda belgilanmagan.",
+    "points": [
+      "Senat O'zbekistonda haydovchilik imtihonlari narxi oshishi haqidagi xabarlarni rad etdi.",
+      "Imtihonlar narxini oshirish masalasi Senatda ko'rib chiqilmagani ma'lum qilindi.",
+      "Xususiy imtihon markazlari uchun yagona tarif qonunchilikda belgilanmagan.",
+      "Buxoroda 1,5 ming dollarga guvohnoma va'da qilgan shaxs ushlandi."
+    ],
+    "category": "fees",
+    "importance": 3,
+    "score": 44,
+    "published": "2026-12-10T13:45:00.000Z",
+    "created": "2026-12-10T18:06:41.033Z",
+    "coverage": 1,
+    "source": {
+      "name": "Podrobno.uz",
+      "url": "https://podrobno.uz/cat/obchestvo/v-senate-oprovergli-slukhi-o-povyshenii-stoimosti-ekzamenov-na-voditelskie-prava",
+      "title": "В Сенате опровергли слухи о повышении стоимости экзаменов на водительские права",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0050556605f0",
     "slug": "turkiya-germaniya-talaba-vizasida-xitoydan-ozib-ketdi-005055",
     "title": "Turkiya Germaniya talaba vizasida Xitoydan o'zib ketdi",
