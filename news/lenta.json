@@ -1,7 +1,13 @@
 {
   "note": "Avtomat lenta indeksi. newsbot/src/build.mjs yozadi — qo'lda tahrirlamang.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "posts": [
+    {
+      "slug": "buyuk-britaniyada-xalqaro-talabalar-soni-kamaydi-94a187",
+      "title": "Buyuk Britaniyada xalqaro talabalar soni kamaydi",
+      "date": "2026-12-15",
+      "category": "guide"
+    },
     {
       "slug": "ozbekistonda-haydovchilik-imtihonlari-narxi-oshishi-rad-etil-ffc54f",
       "title": "O'zbekistonda haydovchilik imtihonlari narxi oshishi rad etildi",

@@ -1,5 +1,30 @@
 [
   {
+    "id": "94a187ee520e",
+    "slug": "buyuk-britaniyada-xalqaro-talabalar-soni-kamaydi-94a187",
+    "title": "Buyuk Britaniyada xalqaro talabalar soni kamaydi",
+    "summary": "2025/26 o'quv yilida Buyuk Britaniya universitetlarida xalqaro talabalar soni 26 755 nafarga kamaydi. HESA ma'lumotlariga ko'ra, magistratura bosqichiga yangi kirganlar soni 10 foizga qisqargan. Shu bilan birga, mamlakatdan tashqarida Buyuk Britaniya ta'limini olayotgan talabalar soni oshdi.",
+    "points": [
+      "2025/26 yilda Buyuk Britaniyada xalqaro talabalar soni 26 755 ga kamaydi.",
+      "Yangi magistrantlar soni 10 foizga kamayib, 251 740 nafarni tashkil etdi.",
+      "Chet elda Buyuk Britaniya ta'limini olayotganlar soni 708 830 nafarga yetdi."
+    ],
+    "category": "guide",
+    "importance": 3,
+    "score": 37,
+    "published": "2026-12-15T11:05:41.000Z",
+    "created": "2026-12-15T14:26:10.933Z",
+    "coverage": 1,
+    "source": {
+      "name": "The PIE News",
+      "url": "https://thepienews.com/taught-masters-slump-drives-27k-drop-in-uk-international-students",
+      "title": "Taught masters slump drives 27k drop in UK international students",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ffc54f1a8da6",
     "slug": "ozbekistonda-haydovchilik-imtihonlari-narxi-oshishi-rad-etil-ffc54f",
     "title": "O'zbekistonda haydovchilik imtihonlari narxi oshishi rad etildi",
