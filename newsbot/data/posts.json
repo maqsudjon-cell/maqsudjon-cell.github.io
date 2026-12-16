@@ -1,5 +1,30 @@
 [
   {
+    "id": "1e437d6a2502",
+    "slug": "buyuk-britaniyada-firs-tizimi-kuchga-kirdi-1e437d",
+    "title": "Buyuk Britaniyada FIRS tizimi kuchga kirdi",
+    "summary": "Buyuk Britaniyada Xorijiy ta'sirni ro'yxatga olish sxemasi (FIRS) 2025-yil 1-iyulda kuchga kirdi. Ushbu tizim mamlakatda xorijiy davlatlar topshirig'i bilan amalga oshiriladigan faoliyatni nazorat qiladi. Tegishli shartlarga javob beradigan shaxslar va tashkilotlar ro'yxatdan o'tishi shart.",
+    "points": [
+      "FIRS sxemasi Buyuk Britaniyada 2025-yil 1-iyulda kuchga kirdi.",
+      "Tizim faoliyatni ro'yxatga olish uchun 2 ta darajadan iborat.",
+      "Xorijiy davlat topshirig'i bilan ishlaydiganlar ro'yxatdan o'tishi kerak."
+    ],
+    "category": "guide",
+    "importance": 2,
+    "score": 37,
+    "published": "2026-12-15T17:06:17.000Z",
+    "created": "2026-12-16T08:30:00.428Z",
+    "coverage": 1,
+    "source": {
+      "name": "GOV.UK",
+      "url": "https://gov.uk/government/collections/foreign-influence-registration-scheme",
+      "title": "Foreign Influence Registration Scheme",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "94a187ee520e",
     "slug": "buyuk-britaniyada-xalqaro-talabalar-soni-kamaydi-94a187",
     "title": "Buyuk Britaniyada xalqaro talabalar soni kamaydi",
