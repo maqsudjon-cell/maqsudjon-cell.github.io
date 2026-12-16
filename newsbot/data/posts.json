@@ -1,5 +1,30 @@
 [
   {
+    "id": "5985e8bea169",
+    "slug": "finlandiyada-talaba-vizasi-qoidalari-ozgaradi-5985e8",
+    "title": "Finlandiyada talaba vizasi qoidalari o'zgaradi",
+    "summary": "Finlandiya 2027-yilda xalqaro talabalar uchun viza qoidalarini kuchaytiradi. Aprel oyida oilani birlashtirish uchun bir yillik kutish muddati kiritiladi, oktyabrdan esa til bilish darajasini tasdiqlash talab etiladi.",
+    "points": [
+      "2027-yilda Finlandiya talabalar uchun viza qoidalarini kuchaytiradi.",
+      "Aprel oyida oilani birlashtirish uchun bir yillik kutish muddati boshlanadi.",
+      "Oktyabr oyidan boshlab o'qish tilini bilishni tasdiqlash talab qilinadi."
+    ],
+    "category": "exam-update",
+    "importance": 4,
+    "score": 30,
+    "published": "2026-12-16T13:44:24.000Z",
+    "created": "2026-12-16T19:26:10.164Z",
+    "coverage": 1,
+    "source": {
+      "name": "The PIE News",
+      "url": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency",
+      "title": "Finland to tie student residence permits to language proficiency",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1e437d6a2502",
     "slug": "buyuk-britaniyada-firs-tizimi-kuchga-kirdi-1e437d",
     "title": "Buyuk Britaniyada FIRS tizimi kuchga kirdi",
