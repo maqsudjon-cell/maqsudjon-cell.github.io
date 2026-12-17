@@ -1,5 +1,30 @@
 [
   {
+    "id": "6839e2dec3ca",
+    "slug": "xitoy-universitetida-ozbek-tili-kafedrasi-ochilishi-mumkin-6839e2",
+    "title": "Xitoy universitetida o'zbek tili kafedrasi ochilishi mumkin",
+    "summary": "Xitoy universitetida o'zbek tili kafedrasini ochish bo'yicha memorandum imzolandi. Kelishuv o'qituvchi va talabalar almashinuvi hamda ilmiy tadqiqotlarni o'z ichiga oladi.",
+    "points": [
+      "Tomonlar o'zaro anglashuv memorandumini imzoladi.",
+      "Dastur o'qituvchi va talabalar almashinuvini nazarda tutadi.",
+      "Qo'shma ilmiy tadqiqotlar o'tkazish rejalashtirilgan."
+    ],
+    "category": "guide",
+    "importance": 3,
+    "score": 68,
+    "published": "2026-12-17T04:53:57.000Z",
+    "created": "2026-12-17T06:37:08.314Z",
+    "coverage": 1,
+    "source": {
+      "name": "Sputnik O'zbekiston",
+      "url": "https://uz.sputniknews.ru/20261217/v-kitayskom-universitete-mogut-otkryt-kafedru-uzbekskogo-yazyka-62824231.html",
+      "title": "В китайском университете могут открыть кафедру узбекского языка",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5985e8bea169",
     "slug": "finlandiyada-talaba-vizasi-qoidalari-ozgaradi-5985e8",
     "title": "Finlandiyada talaba vizasi qoidalari o'zgaradi",
