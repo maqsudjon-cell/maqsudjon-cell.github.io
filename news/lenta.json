@@ -1,7 +1,13 @@
 {
   "note": "Avtomat lenta indeksi. newsbot/src/build.mjs yozadi — qo'lda tahrirlamang.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "posts": [
+    {
+      "slug": "ozbekistonda-otalarga-5-kunlik-tatil-berilishi-mumkin-559d2f",
+      "title": "O‘zbekistonda otalarga 5 kunlik ta'til berilishi mumkin",
+      "date": "2026-12-22",
+      "category": "guide"
+    },
     {
       "slug": "ofqual-malaka-soxtakorligiga-qarshi-rejasini-elon-qildi-fe7f6c",
       "title": "Ofqual malaka soxtakorligiga qarshi rejasini e'lon qildi",

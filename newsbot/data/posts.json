@@ -1,5 +1,30 @@
 [
   {
+    "id": "559d2fbf8fa6",
+    "slug": "ozbekistonda-otalarga-5-kunlik-tatil-berilishi-mumkin-559d2f",
+    "title": "O‘zbekistonda otalarga 5 kunlik ta'til berilishi mumkin",
+    "summary": "O‘zbekistonda farzand tug‘ilganda otalarga o‘rtacha ish haqi saqlangan holda 5 kalendar kunlik haq to‘lanadigan ta'til berish rejalashtirilmoqda. Bu qonun loyihasi Senat majlisida muhokama qilindi.",
+    "points": [
+      "Otalarga farzand tug‘ilganda 5 kunlik haq to‘lanadigan ta'til beriladi.",
+      "Loyihaga ko‘ra xodimning o‘rtacha ish haqi saqlanib qoladi.",
+      "Masala 22-dekabr kuni Senatning 23-yalpi majlisida muhokama qilindi."
+    ],
+    "category": "guide",
+    "importance": 3,
+    "score": 66,
+    "published": "2026-12-22T14:51:00.000Z",
+    "created": "2026-12-22T16:42:34.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/en/uzbekistan/230525-uzbekistan-to-grant-fathers-5-days-of-leave-following-childbirth.html",
+      "title": "Uzbekistan to grant fathers 5 days of leave following childbirth",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "fe7f6c4e270c",
     "slug": "ofqual-malaka-soxtakorligiga-qarshi-rejasini-elon-qildi-fe7f6c",
     "title": "Ofqual malaka soxtakorligiga qarshi rejasini e'lon qildi",
