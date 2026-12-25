@@ -1,5 +1,30 @@
 [
   {
+    "id": "8de3618a7a45",
+    "slug": "air-cara-bes-samolyotda-tugilgan-bolaga-bepul-parvoz-berdi-8de361",
+    "title": "Air Caraïbes samolyotda tug'ilgan bolaga bepul parvoz berdi",
+    "summary": "Fransiyaning Air Caraïbes aviakompaniyasining Gvadelupadan Parijga uchayotgan samolyotida o'g'il bola dunyoga keldi. Atlantika okeani ustida sodir bo'lgan ushbu voqeadan so'ng aviakompaniya chaqaloqqa maxsus sovg'a taqdim etdi. Unga 25 yoshgacha bepul parvoz qilish huquqi berildi.",
+    "points": [
+      "Voqea 2026-yil 16-dekabr kuni TX541 reysida sodir bo'ldi.",
+      "Samolyot Gvadelupadan Parijga Atlantika okeani ustidan uchayotgan edi.",
+      "Air Caraïbes chaqaloqqa 25 yoshigacha bepul parvozlarni taqdim etdi."
+    ],
+    "category": "guide",
+    "importance": 2,
+    "score": 40,
+    "published": "2026-12-25T07:55:00.000Z",
+    "created": "2026-12-25T10:25:17.778Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/en/world/230774-airline-grants-baby-born-on-plane-free-flights-until-age-25.html",
+      "title": "Airline grants baby born on plane free flights until age 25",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "559d2fbf8fa6",
     "slug": "ozbekistonda-otalarga-5-kunlik-tatil-berilishi-mumkin-559d2f",
     "title": "O‘zbekistonda otalarga 5 kunlik ta'til berilishi mumkin",

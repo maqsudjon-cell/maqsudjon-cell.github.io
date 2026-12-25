@@ -6,7 +6,15 @@
     <atom:link href="https://flarestamina.com/news/lenta/feed.xml" rel="self" type="application/rss+xml"/>
     <description>IELTS, til imtihonlari, viza va grant xabarlari o'zbek tilida.</description>
     <language>uz</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:51:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:55:00 GMT</lastBuildDate>
+    <item>
+      <title>Air Caraïbes samolyotda tug&#39;ilgan bolaga bepul parvoz berdi</title>
+      <link>https://flarestamina.com/news/x/air-cara-bes-samolyotda-tugilgan-bolaga-bepul-parvoz-berdi-8de361/</link>
+      <guid isPermaLink="true">https://flarestamina.com/news/x/air-cara-bes-samolyotda-tugilgan-bolaga-bepul-parvoz-berdi-8de361/</guid>
+      <pubDate>Fri, 25 Dec 2026 07:55:00 GMT</pubDate>
+      <category>foydali</category>
+      <description>Fransiyaning Air Caraïbes aviakompaniyasining Gvadelupadan Parijga uchayotgan samolyotida o&#39;g&#39;il bola dunyoga keldi. Atlantika okeani ustida sodir bo&#39;lgan ushbu voqeadan so&#39;ng aviakompaniya chaqaloqqa maxsus sovg&#39;a taqdim etdi. Unga 25 yoshgacha bepul parvoz qilish huquqi berildi.</description>
+    </item>
     <item>
       <title>O‘zbekistonda otalarga 5 kunlik ta&#39;til berilishi mumkin</title>
       <link>https://flarestamina.com/news/x/ozbekistonda-otalarga-5-kunlik-tatil-berilishi-mumkin-559d2f/</link>
@@ -318,14 +326,6 @@
       <pubDate>Thu, 03 Sep 2026 01:10:00 GMT</pubDate>
       <category>narx</category>
       <description>O‘zbekistonda IELTS imtihonini topshirish narxi oshirildi. Endilikda Academic va General Training formatlari uchun to‘lov 2 million 798 ming so‘mni tashkil etadi. Avvalgi narxga nisbatan o‘sish 134 ming so‘m yoki qariyb 5 foizni tashkil etdi.</description>
-    </item>
-    <item>
-      <title>Pearson PTE imtihoni uchun yangi AI platformasini chiqardi</title>
-      <link>https://flarestamina.com/news/x/pearson-pte-imtihoni-uchun-yangi-ai-platformasini-chiqardi-76d89c/</link>
-      <guid isPermaLink="true">https://flarestamina.com/news/x/pearson-pte-imtihoni-uchun-yangi-ai-platformasini-chiqardi-76d89c/</guid>
-      <pubDate>Thu, 27 Aug 2026 11:55:16 GMT</pubDate>
-      <category>foydali</category>
-      <description>Pearson kompaniyasi PTE imtihoniga tayyorlanuvchilar uchun yangi sun&#39;iy intellekt platformasini ishga tushirdi. Ushbu vosita orqali foydalanuvchilar sinov testlarini topshirishlari va AI repetitordan tezkor baho hamda tavsiyalar olishlari mumkin.</description>
     </item>
   </channel>
 </rss>
