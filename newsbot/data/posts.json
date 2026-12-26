@@ -1,5 +1,29 @@
 [
   {
+    "id": "965d16111471",
+    "slug": "buyuk-britaniyalik-91-yoshli-ayol-40-yildir-raqsga-tushadi-965d16",
+    "title": "Buyuk Britaniyalik 91 yoshli ayol 40 yildir raqsga tushadi",
+    "summary": "Buyuk Britaniyalik 91 yoshli Rut Douson 40 yildan beri raqs tushib keladi. Turmush o'rtog'i vafot etgach, do'stlari uni raqs zaliga taklif qilgan va u ushbu taklifni qabul qilgan.",
+    "points": [
+      "Buyuk Britaniyalik Rut Douson 91 yoshda.",
+      "U turmush o'rtog'i vafot etganidan keyin 40 yil raqsga tushgan."
+    ],
+    "category": "guide",
+    "importance": 1,
+    "score": 39,
+    "published": "2026-12-26T12:40:00.000Z",
+    "created": "2026-12-26T13:43:14.618Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/en/world/230901-91-year-old-woman-has-been-dancing-for-40-years-and-has-a-remarkable-dream.html",
+      "title": "91-year-old woman has been dancing for 40 years and has a remarkable dream",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5030a63d3b32",
     "slug": "javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-taqdirl-5030a6",
     "title": "Javohir Sindarov \"Buyuk xizmatlari uchun\" ordeni bilan taqdirlandi",
