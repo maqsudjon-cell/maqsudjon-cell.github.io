@@ -1,5 +1,29 @@
 [
   {
+    "id": "5030a63d3b32",
+    "slug": "javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-taqdirl-5030a6",
+    "title": "Javohir Sindarov \"Buyuk xizmatlari uchun\" ordeni bilan taqdirlandi",
+    "summary": "25-dekabr kuni 19-jahon chempioni Javohir Sindarov \"Buyuk xizmatlari uchun\" ordeni bilan taqdirlandi. Shuningdek, prezident farmoniga muvofiq uning murabbiylariga ham davlat mukofotlari topshirildi.",
+    "points": [
+      "Javohir Sindarov 25-dekabr kuni \"Buyuk xizmatlari uchun\" ordenini oldi.",
+      "Prezident farmoni bilan chempionning murabbiylariga davlat mukofotlari berildi."
+    ],
+    "category": "guide",
+    "importance": 3,
+    "score": 69,
+    "published": "2026-12-26T03:06:00.000Z",
+    "created": "2026-12-26T06:38:54.336Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/en/sport/230850-javokhir-sindarov-draws-attention-on-social-media-with-heartfelt-remarks-following-presidential-recognition.html",
+      "title": "Javokhir Sindarov draws attention on social media with heartfelt remarks following presidential recognition",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8de3618a7a45",
     "slug": "air-cara-bes-samolyotda-tugilgan-bolaga-bepul-parvoz-berdi-8de361",
     "title": "Air Caraïbes samolyotda tug'ilgan bolaga bepul parvoz berdi",

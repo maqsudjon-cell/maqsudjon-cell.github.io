@@ -6,7 +6,15 @@
     <atom:link href="https://flarestamina.com/news/lenta/feed.xml" rel="self" type="application/rss+xml"/>
     <description>IELTS, til imtihonlari, viza va grant xabarlari o'zbek tilida.</description>
     <language>uz</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Javohir Sindarov &quot;Buyuk xizmatlari uchun&quot; ordeni bilan taqdirlandi</title>
+      <link>https://flarestamina.com/news/x/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-taqdirl-5030a6/</link>
+      <guid isPermaLink="true">https://flarestamina.com/news/x/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-taqdirl-5030a6/</guid>
+      <pubDate>Sat, 26 Dec 2026 03:06:00 GMT</pubDate>
+      <category>foydali</category>
+      <description>25-dekabr kuni 19-jahon chempioni Javohir Sindarov &quot;Buyuk xizmatlari uchun&quot; ordeni bilan taqdirlandi. Shuningdek, prezident farmoniga muvofiq uning murabbiylariga ham davlat mukofotlari topshirildi.</description>
+    </item>
     <item>
       <title>Air Caraïbes samolyotda tug&#39;ilgan bolaga bepul parvoz berdi</title>
       <link>https://flarestamina.com/news/x/air-cara-bes-samolyotda-tugilgan-bolaga-bepul-parvoz-berdi-8de361/</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 07 Sep 2026 03:05:00 GMT</pubDate>
       <category>foydali</category>
       <description>O‘zbekiston Respublikasi Markaziy banki oliy ta’lim muassasalari bitiruvchilari uchun maxsus stipendiya dasturini e’lon qildi. Ushbu tashabbus talabalarni moliyaviy qo‘llab-quvvatlash va ularga amaliyot o‘tash imkoniyatini beradi.</description>
-    </item>
-    <item>
-      <title>O‘zbekistonda IELTS imtihoni narxi oshdi</title>
-      <link>https://flarestamina.com/news/x/ozbekistonda-ielts-imtihoni-narxi-oshdi-154e94/</link>
-      <guid isPermaLink="true">https://flarestamina.com/news/x/ozbekistonda-ielts-imtihoni-narxi-oshdi-154e94/</guid>
-      <pubDate>Thu, 03 Sep 2026 01:10:00 GMT</pubDate>
-      <category>narx</category>
-      <description>O‘zbekistonda IELTS imtihonini topshirish narxi oshirildi. Endilikda Academic va General Training formatlari uchun to‘lov 2 million 798 ming so‘mni tashkil etadi. Avvalgi narxga nisbatan o‘sish 134 ming so‘m yoki qariyb 5 foizni tashkil etdi.</description>
     </item>
   </channel>
 </rss>
