@@ -1,5 +1,30 @@
 [
   {
+    "id": "b49c4146b943",
+    "slug": "neftchi-klubining-beshta-xorijiy-futbolchisiga-fuqarolik-ber-b49c41",
+    "title": "Neftchi klubining beshta xorijiy futbolchisiga fuqarolik berildi",
+    "summary": "Farg‘onaning “Neftchi” jamoasida o‘ynayotgan besh nafar xorijiy futbolchiga O‘zbekiston Respublikasi fuqaroligi berildi. Futbol eksperti Alisher Nikimbayevning ma'lum qilishicha, fuqarolik olgan o‘yinchilar soni uchta emas, beshta.",
+    "points": [
+      "Farg‘onaning \"Neftchi\" klubining besh nafar xorijiy futbolchisiga fuqarolik berildi.",
+      "Fuqarolik olgan futbolchilar soni beshta ekani ma'lum qilindi.",
+      "Futbolchilar fuqarolik olish uchun O‘zbekiston Prezidentiga ariza topshirgan."
+    ],
+    "category": "guide",
+    "importance": 2,
+    "score": 70,
+    "published": "2026-12-29T10:02:00.000Z",
+    "created": "2026-12-29T17:12:15.536Z",
+    "coverage": 1,
+    "source": {
+      "name": "Zamin.uz",
+      "url": "https://zamin.uz/en/sport/231151-major-news-from-champions-neftchi-five-foreign-players-granted-uzbek-citizenship.html",
+      "title": "Major News from Champions Neftchi: Five Foreign Players Granted Uzbek Citizenship!",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "965d16111471",
     "slug": "buyuk-britaniyalik-91-yoshli-ayol-40-yildir-raqsga-tushadi-965d16",
     "title": "Buyuk Britaniyalik 91 yoshli ayol 40 yildir raqsga tushadi",
